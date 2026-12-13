@@ -1,0 +1,7 @@
+The assessment's official starter pack data is not included in this bundle.
+Place the following unchanged files in this folder:
+- orders.csv
+- experiment.csv
+- weekly_orders.csv
+
+Do not create substitute CSVs: automatic checks expect the official files.
